@@ -77,3 +77,6 @@ target/
 .python-version
 .mutmut-cache
 html
+
+# pycharm
+.idea
